@@ -11,7 +11,7 @@ Common issues connecting to your OBD dongle and how to fix them.
 **Fix:**
 - Use **Chrome** or **Edge** on desktop (Windows, macOS, Linux) or Android
 - iOS Safari, Firefox, and Brave do NOT support Web Bluetooth
-- If running inside an iframe (like Claude.ai's artifact viewer), download the HTML file and open it directly — iframes block Bluetooth permissions
+- If running inside an iframe (such as an embedded preview), download the HTML file and open it directly — iframes block Bluetooth permissions
 
 ---
 
